@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is uveitis worth</title>
+<meta name="claude:search" content="An episode page for a short ophthalmology podcast conversation between three uveitis specialists responding to a study that ranked uveitis as the lowest-return subspecialty. It shows each doctor in a circular iris-style portrait frame with their main point, then lists the interview questions in order with who answered and a summary of each answer. Deep blue header with a red accent, like an eye exam chart or episode show notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  work, calm and professional, a medical society's episode notes
+   IDEA   a slit-lamp exam: each speaker framed as an iris you look into
+   PICTURE three large portraits, each ringed by a drawn iris
+   COLOUR deep ocular blue field, white, inflamed-eye red as the one accent
+   TYPE   Sora 700 display + Source Sans 3 text
+   LAYOUT blue band with title over three irises in a row; stacks on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1620);--ink:light-dark(#0f1b24,#e8eef2);--muted:light-dark(#4a5a66,#a7b6c1);--deep:#0b3a55;--deep2:#082a3e;--red:#e0483a;--line:light-dark(#dfe6eb,#21313d);--card:light-dark(#f4f7f9,#102230)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--deep),var(--deep2));color:#fff}
+.hero h1{font-size:clamp(32px,5vw,52px);max-width:16ch;text-wrap:balance}
+.lede{color:#cfe0ea;max-width:62ch;margin:14px 0 0}
+.lede b{color:#fff}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:clamp(28px,4vw,48px)}
+.doc{text-align:center}
+.iris{position:relative;width:min(100%,240px);aspect-ratio:1;margin:0 auto;border-radius:50%;outline-offset:6px}
+.iris:focus-visible{outline:3px solid var(--red)}
+.iris svg{position:absolute;inset:0;width:100%;height:100%}
+.photo{position:absolute;inset:17%;border-radius:50%;overflow:hidden;background:#06202f;display:grid;place-items:center;font:700 clamp(26px,4vw,40px)/1 Sora,sans-serif;color:#7fb3cf}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.add{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);background:var(--red);color:#fff;font-size:13px;font-weight:600;padding:3px 10px;border-radius:20px;white-space:nowrap}
+.has .add{opacity:0;transition:opacity .2s}.iris:hover .add{opacity:1}
+.doc h2{font-size:22px;margin-top:16px}
+.role{color:#b9cfdc;font-size:15px;margin-top:4px}
+.tag{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;padding:2px 10px;border-radius:20px;border:1px solid #3f6f8a;color:#d8e8f1}
+.point{margin:14px auto 0;max-width:30ch;font-size:16px;color:#fff}
+.hint{margin-top:26px;font-size:14px;color:#a9c3d3;text-align:center}
+@media(max-width:700px){.trio{grid-template-columns:minmax(0,1fr)}.iris{width:200px}}
+</style>
+<header class="band hero"><div class="wrap">
+  <h1>What is a uveitis career actually worth?</h1>
+  <p class="lede">A <i>JAMA</i> (Journal of the American Medical Association) <i>Ophthalmology</i> study by Azam et al. ranked uveitis as the <b>lowest-return subspecialty</b> in ophthalmology, based on three salaries. Three uveitis specialists push back on the numbers and on what the numbers leave out.</p>
+  <div class="trio" id="trio"></div>
+  
+  <input type="file" id="file" accept="image/*" hidden>
+</div></header>
+
+<style>
+.msg{background:var(--card);border-bottom:1px solid var(--line)}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px)}
+.pillar h3{font-size:20px}
+.pillar h3 span{color:var(--red)}
+.pillar p{margin:8px 0 0;color:var(--muted)}
+.msg h2{font-size:clamp(24px,3vw,32px);margin-bottom:24px}
+@media(max-width:700px){.pillars{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band msg"><div class="wrap">
+  <h2>The message in three parts</h2>
+  <div class="pillars">
+    <div class="pillar"><h3><span>1.</span> The data were weak</h3><p>Three salaries from one university system. A $50,000 shift in one salary moves the reported NPV (net present value) by about $850,000.</p></div>
+    <div class="pillar"><h3><span>2.</span> The pay is comparable</h3><p>Real-world AUS (American Uveitis Society) data put uveitis salaries at roughly $300,000–400,000 a year, in line with other subspecialties.</p></div>
+    <div class="pillar"><h3><span>3.</span> ROI measures one thing</h3><p>ROI (return on investment) leaves out patients' vision saved, fellows trained, research and loving the work.</p></div>
+  </div>
+</div></section>
+
+<style>
+.qs h2{font-size:clamp(24px,3vw,32px)}
+.qs .sub{color:var(--muted);margin:8px 0 28px}
+.q{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding:22px 0;border-top:1px solid var(--line)}
+.num{font:700 30px/1 Sora,sans-serif;color:var(--red)}
+.q h3{font-size:20px;line-height:1.25}
+.who{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px}
+.who span{font-size:13px;font-weight:600;padding:2px 10px;border-radius:20px;background:color-mix(in srgb,var(--deep) 12%,transparent);color:light-dark(var(--deep),#9fd0ea)}
+.q ul{margin:0;padding-left:20px}
+.q li{margin:4px 0}
+.q blockquote{margin:12px 0 0;padding-left:14px;border-left:3px solid var(--red);font-style:italic;color:var(--muted)}
+.foot{color:var(--muted);font-size:15px;border-top:1px solid var(--line);padding-top:20px;margin-top:8px}
+@media(max-width:600px){.q{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+<section class="band qs"><div class="wrap">
+  <h2>The questions, in order</h2>
+  <p class="sub">Asked by Dr. Gonzales. The salary question was recorded after the main conversation and fits in after question 5.</p>
+  <div id="qlist"></div>
+  <p class="foot">Read the full reply in the October 2026 issue of <i>JAMA Ophthalmology</i>. Compensation findings were also reported in <i>Retinal Physician</i> earlier in 2026.</p>
+</div></section>
+
+<script>
+{
+const docs=[
+ {id:'jg',ini:'JG',img:'img/gonzales-john.jpg',name:'John A. Gonzales, MD',role:'Professor, Francis I. Proctor Foundation, UCSF (University of California, San Francisco)',tag:'Host',point:'ROI captures only one dimension of a career. Ask any of us why we do this, and the answer is never a number.'},
+ {id:'na',ini:'NA',img:'img/acharya-nisha.jpg',name:'Nisha Acharya, MD',role:'Professor, Francis I. Proctor Foundation, UCSF',tag:'Guest',point:'Three salaries are far too few. The estimates are highly fragile and can’t speak for a whole subspecialty.'},
+ {id:'et',ini:'ET',img:'img/tsui-edmund.webp',name:'Edmund Tsui, MD',role:'Associate Professor, Stein Eye Institute, UCLA (University of California, Los Angeles)',tag:'Guest',point:'If trainees cross uveitis off their list, fewer specialists means patients go without care. Be transparent: pay is comparable.'}
+];
+const qs=[
+ {q:'When you first read the paper ranking uveitis as the lowest-return subspecialty, what was your reaction?',who:['Dr. Acharya'],a:['Sad and disappointed: “I love uveitis.”','Supports using public salary data, but worried about how it was used and the message it sends.','Main concern: the effect on trainees’ perception of the field.']},
+ {q:'The analysis rested on just three uveitis specialists from one system. What does that sample size signal?',who:['Dr. Acharya','Dr. Gonzales'],a:['The estimates are highly fragile; three people can’t represent a subspecialty.','No transparency on how the three were chosen, and the UC system has more than three uveitis faculty.','Pay from VA (Veterans Affairs) or county hospitals may be missing, so one low salary can skew the mean.','A $50,000 shift in salary moves the NPV by about $850,000.'],quote:'Everything downstream flows from just those three salaries.'},
+ {q:'What has your career given you that a salary-based ROI calculation would never capture?',who:['Dr. Acharya'],a:['The finances have been solid; you can live well, even in an expensive area.','There’s a need for uveitis care everywhere: private practice, academia, HMOs (health maintenance organizations).','Open doors to research, teaching and industry work as the field develops.']},
+ {q:'What worries you about a trainee who reads the paper and crosses uveitis off their list?',who:['Dr. Tsui'],a:['Money matters, especially with loans and cost of living, but it’s not the only factor.','Discuss the paper and its limitations openly with trainees, for example in journal club.','Fewer residents entering means fewer specialists and patients who can’t be served.']},
+ {q:'Is fellowship choice really a financial decision? How should residents choose?',who:['Dr. Tsui'],a:['Pick a career you enjoy, not just a job, and colleagues you enjoy in a small, close field.','Uveitis lets you choose your own mix of medical and surgical work.','Constant collaboration with rheumatology, infectious disease, immunology and microbiology.']},
+ {q:'In the real world, what do uveitis specialists actually earn?',who:['Dr. Tsui','Dr. Gonzales'],a:['AUS data suggest about $300,000–400,000 a year, more with a combined subspecialty.','The three salaries in the paper may not represent private practice or other academic centers.','Compensation is often comparable with other subspecialties.'],quote:'Transparency is critical here.'},
+ {q:'What does “return” from a uveitis career look like day to day?',who:['Dr. Acharya','Dr. Tsui'],a:['Dr. Acharya: still wanting to come to work, year after year.','Dr. Tsui: a varied day of patients, research, new imaging and diagnostics, clinical trials, and AI (artificial intelligence).'],quote:'I don’t count down the days until I retire.'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const irisSvg=()=>{let spokes='';for(let i=0;i<96;i++){const a=i/96*Math.PI*2,r1=34+rnd()*3,r2=47+rnd()*2.5,w=(.4+rnd()*.9).toFixed(2),o=(.35+rnd()*.5).toFixed(2);spokes+=`<line x1="${(50+r1*Math.cos(a)).toFixed(2)}" y1="${(50+r1*Math.sin(a)).toFixed(2)}" x2="${(50+r2*Math.cos(a)).toFixed(2)}" y2="${(50+r2*Math.sin(a)).toFixed(2)}" stroke="#6fb0d2" stroke-opacity="${o}" stroke-width="${w}"/>`}
+ return `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#0e4a6a"/><circle cx="50" cy="50" r="48" fill="none" stroke="#e0483a" stroke-width=".9" stroke-opacity=".8"/>${spokes}<circle cx="50" cy="50" r="34" fill="none" stroke="#bfe0f0" stroke-opacity=".5" stroke-width=".6"/></svg>`};
+const load=id=>null;
+const save=(id,v)=>{try{localStorage.setItem('uvpod-'+id,v)}catch(e){}};
+const mem={};
+const trio=document.getElementById('trio');
+const render=()=>{trio.innerHTML=docs.map(d=>{const src=mem[d.id]||load(d.id)||d.img;return `<article class="doc"><div class="iris${src?' has':''}" data-id="${d.id}">${irisSvg()}<div class="photo">${src?`<img alt="${esc(d.name)}" src="${esc(src)}">`:esc(d.ini)}</div></div><h2>${esc(d.name)}</h2><div class="role">${esc(d.role)}</div><span class="tag">${esc(d.tag)}</span><p class="point">${esc(d.point)}</p></article>`}).join('')};
+render();
+document.getElementById('qlist').innerHTML=qs.map((x,i)=>`<div class="q"><div class="num">${i+1}</div><div><h3>${esc(x.q)}</h3><div class="who">${x.who.map(w=>`<span>${esc(w)}</span>`).join('')}</div><ul>${x.a.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>${x.quote?`<blockquote>“${esc(x.quote)}”</blockquote>`:''}</div></div>`).join('');
+const file=document.getElementById('file');let target=null;
+const pick=el=>{target=el.dataset.id;file.value='';file.click()};
+trio.addEventListener('click',e=>{const el=e.target.closest('.iris');if(el)pick(el)});
+trio.addEventListener('keydown',e=>{const el=e.target.closest('.iris');if(el&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(el)}});
+const useFile=(f,id)=>{if(!f||!f.type.startsWith('image/'))return;const img=new Image();const url=URL.createObjectURL(f);img.onload=()=>{const s=420,c=document.createElement('canvas');c.width=c.height=s;const m=Math.min(img.width,img.height);c.getContext('2d').drawImage(img,(img.width-m)/2,(img.height-m)/2,m,m,0,0,s,s);const data=c.toDataURL('image/jpeg',.85);mem[id]=data;save(id,data);URL.revokeObjectURL(url);render()};img.src=url};
+file.addEventListener('change',()=>useFile(file.files[0],target));
+trio.addEventListener('dragover',e=>{if(e.target.closest('.iris'))e.preventDefault()});
+trio.addEventListener('drop',e=>{const el=e.target.closest('.iris');if(!el)return;e.preventDefault();useFile(e.dataTransfer.files[0],el.dataset.id)});
+}
+</script>
+</body>
+</html>
